@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>StockBridge AI</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>StockBridge AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Sora:wght@600;800&family=Instrument+Serif:ital@1&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f2f7f8;--card:#ffffffd9;--ink:#10243a;--mut:#53677c;--line:#10243a1a;--a:#087f8c;--b:#19c3a6}
 :root[data-theme=dark]{--bg:#06131f;--card:#10243ad9;--ink:#eaf5f7;--mut:#9fb6c6;--line:#ffffff1f}
@@ -28,6 +28,28 @@ nav button{display:flex;flex-direction:column;align-items:center;font-size:12px;
 .hero{position:relative;overflow:hidden;border-radius:30px;box-shadow:0 24px 60px #087f8c45}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:radial-gradient(#000,transparent 75%);mask-image:radial-gradient(#000,transparent 75%)}.hero>*{position:relative}.hero button{background:#fff;color:#10243a;width:auto;padding:12px 34px;border-radius:99px}
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--b);box-shadow:0 0 0 4px #19c3a633}
 .g>.c{transition:transform .35s cubic-bezier(.3,1.8,.5,1),box-shadow .35s}.g>.c:hover{transform:translateY(-5px);box-shadow:0 20px 40px #087f8c33}h2{letter-spacing:-.02em}
+:root[data-theme=dark]{--bg:#070b16;--card:#121a2fcc;--ink:#f1f4ff;--mut:#9aa6c4;--line:#ffffff17;--a:#5b5bf0;--b:#2dd4bf}
+:root{--a:#4f46e5;--b:#0d9488}body{background-image:radial-gradient(#8892b01f 1px,transparent 1px);background-size:26px 26px}
+h1,h2,.brand{font-family:Sora,'Noto Sans Devanagari',sans-serif}header{border-bottom:1px solid var(--line)}
+button{background:linear-gradient(115deg,var(--a),#2563eb 55%,var(--b));background-size:180% 100%;transition:.35s}button:hover{background-position:100% 0}
+header button{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.brand i,.hero button{box-shadow:0 8px 24px #5b5bf055}.hero{background:radial-gradient(90% 90% at 100% 0,#2dd4bf55,transparent),radial-gradient(80% 100% at 0 100%,#7c3aed88,transparent),#0d1430;padding:clamp(36px,8vw,90px) 20px;border:1px solid #ffffff22}
+img{width:100%;max-height:260px;object-fit:cover}
+nav{display:grid;grid-template-columns:repeat(5,1fr);border-radius:24px;overflow:visible;max-height:65vh;overflow-y:auto}nav button{background:none;color:var(--ink);justify-content:center;padding:7px 2px;font-size:11px}nav button.on{background:linear-gradient(135deg,var(--a),var(--b));color:#fff}nav button:nth-child(n+5):not(.more){display:none}nav.all button:nth-child(n){display:flex}
+@media(min-width:900px){body{padding:0 0 30px 232px}header{padding:14px 28px}main{max-width:1180px;padding:28px}nav{top:0;bottom:0;left:0;right:auto;width:232px;max-height:none;border-radius:0;display:flex;flex-direction:column;padding:80px 14px}nav button,nav button:nth-child(n+5):not(.more){display:flex;flex-direction:row;gap:12px;justify-content:flex-start;font-size:15px;padding:11px 14px;border-radius:14px;width:100%}nav .more{display:none!important}.g{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}#msg{left:auto;width:420px}}
+
+:root{--bg:#f5f7f1;--card:#fff;--ink:#11160e;--mut:#5b6554;--line:#11160e18;--a:#c6f432;--b:#4d7c0f}
+:root[data-theme=dark]{--bg:#090c09;--card:#131813;--ink:#f3f7ee;--mut:#97a290;--line:#ffffff14;--a:#c6f432;--b:#c6f432}
+body{background-image:none}body:before{background:#4d7c0f;opacity:.22}body:after{display:none}
+.c{border-color:var(--line);border-radius:20px;box-shadow:none;backdrop-filter:none}
+button{background:var(--a);color:#0d1205;border:1px solid transparent;border-radius:99px}button:hover{box-shadow:0 8px 28px #c6f43240}
+.hero{background:radial-gradient(70% 70% at 50% 105%,#c6f43238,transparent),#0d120d;color:#fff;border:1px solid #ffffff14;box-shadow:none;padding:clamp(48px,9vw,110px) 18px}.hero:before{display:none}
+.hero h1{font-size:clamp(38px,9vw,76px);letter-spacing:-.03em}.hero em{font-family:'Instrument Serif','Noto Sans Devanagari',serif;font-weight:400;color:#d9ff6b}
+.pill{display:inline-block;border:1px solid #ffffff2a;border-radius:99px;padding:4px 14px;font-size:13px;margin-bottom:18px}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.hero button{width:auto;background:var(--a);color:#0d1205;box-shadow:none}.hero button.ghost{background:#ffffff12;color:#fff;border-color:#ffffff2a}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}.feat>*{margin:0;cursor:pointer}
+.ic{background:#c6f43214;border:1px solid #c6f43240;box-shadow:none}.ic svg{color:var(--b)}.brand i{background:var(--a);color:#0d1205;box-shadow:none}
+header button{border-radius:99px}nav button.on{background:var(--a);color:#0d1205}.chip{border-color:var(--line)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <header><b class="brand"><i>SB</i>StockBridge AI</b><span><button id="lg"></button> <button id="th" aria-label="theme">◐</button></span></header><main id="m"></main><div id="msg" class="c"></div><nav id="n"></nav>
@@ -36,7 +58,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--b);box-shad
 const CONFIG={apiKey:"AIzaSyD-VL2Sp7NHVw_QS4xl3MZxM2BtiZBVmlc",authDomain:"stockbridge-ai.firebaseapp.com",projectId:"stockbridge-ai",storageBucket:"stockbridge-ai.firebasestorage.app",messagingSenderId:"531100317695",appId:"1:531100317695:web:c5fc881635cd1c658b19ca"};
 // 2) App Check की reCAPTCHA Enterprise site key; MODEL docs के अनुसार बदल सकते हैं
 const RECAPTCHA="",MODEL="gemini-3.8-flash";
-let model,chat=[];
+let model,chat=[],loading=true,cct='';
 
 const D={home:['Home','होम'],market:['Market','बाज़ार'],sell:['Sell','बेचें'],need:['Needs','ज़रूरत'],enq:['Quotes','कोटेशन'],prof:['Profile','प्रोफ़ाइल'],agents:['Agents','सहायक'],guide:['Marketing','मार्केटिंग'],admin:['Admin','एडमिन'],
 hero:['Connect businesses. Unlock opportunities.','कारोबार जोड़ें। नए अवसर खोलें।'],sub:['Find suppliers, reach buyers and move your stock.','सप्लायर खोजें, खरीदार तक पहुँचें और माल बेचें।'],
@@ -55,8 +77,10 @@ anote:['These rule-based helpers run while the app is open. They are not 24×7 A
 fmsg:['Hello, following up on your enquiry for','नमस्ते, आपकी पूछताछ के बारे में:'],dmsg:['Stock available at a negotiable price:','मोलभाव योग्य कीमत पर माल उपलब्ध:'],
 g1:['Pick one city and one category first.','पहले एक शहर और एक श्रेणी चुनें।'],g2:['Meet 10 sellers and add their listings with consent.','10 विक्रेताओं से मिलें और सहमति से उनकी लिस्टिंग डालें।'],g3:['Post real product photos on WhatsApp Business status.','व्हाट्सऐप बिज़नेस स्टेटस पर असली उत्पाद फ़ोटो डालें।'],g4:['Create a free Google Business Profile.','मुफ़्त Google Business Profile बनाएँ।'],g5:['Follow up once. Never spam.','एक बार फ़ॉलो-अप करें। स्पैम न करें।']};
 Object.assign(D,{ai:['AI Assistant','AI सहायक'],q1:['Ask about your business','अपने कारोबार के बारे में पूछें'],askai:['Ask AI','AI से पूछें'],ainote:['AI can be wrong. Do not type private details: free-tier data may be used by Google.','AI गलत हो सकता है। निजी जानकारी न लिखें: मुफ़्त सेवा का डेटा Google उपयोग कर सकता है।'],s1:['Write a WhatsApp message to sell my stock','मेरा माल बेचने के लिए व्हाट्सऐप संदेश लिखें'],s2:['Which buyers should I approach?','मुझे किन खरीदारों से संपर्क करना चाहिए?'],s3:['Make a 7 day marketing plan','7 दिन की मार्केटिंग योजना बनाएँ'],share:['Share on WhatsApp','व्हाट्सऐप पर भेजें'],reset:['Forgot password','पासवर्ड भूल गए']});
+Object.assign(D,{find:['Search','खोजें'],more:['More','और'],tools:['Tools','टूल'],wait:['Connecting...','जुड़ रहा है...'],allc:['All cities','सभी शहर'],review:['Your listing appears in Market after admin approval.','एडमिन की मंज़ूरी के बाद आपकी लिस्टिंग बाज़ार में दिखेगी।'],moqerr:['Minimum order cannot be more than quantity.','न्यूनतम ऑर्डर मात्रा से ज़्यादा नहीं हो सकता।'],gst:['GST calculator','GST कैलकुलेटर'],amt:['Amount ₹','रकम ₹'],gr:['GST %','GST %'],margin:['Profit calculator','मुनाफ़ा कैलकुलेटर'],cost:['Cost price ₹','खरीद कीमत ₹'],sp:['Selling price ₹','बिक्री कीमत ₹'],qm:['Quotation maker','कोटेशन बनाएँ'],cust:['Customer name','ग्राहक का नाम'],calc:['Calculate','हिसाब करें'],wa:['Send on WhatsApp','व्हाट्सऐप पर भेजें']});
+Object.assign(D,{pill:['Free to join','जुड़ना मुफ़्त है'],h1:['Business that','कारोबार जो'],h2:['connects.','जोड़े।'],explore:['Explore market','बाज़ार देखें'],f1:['Post a need','ज़रूरत डालें'],d1:['Say what you want to buy and see matching listings.','क्या खरीदना है बताएँ और मिलती लिस्टिंग देखें।'],f2:['Get quotes','कोटेशन पाएँ'],d2:['Send an enquiry and receive the seller’s rate.','पूछताछ भेजें और विक्रेता की दर पाएँ।'],f3:['Business tools','कारोबारी टूल'],d3:['GST, profit and quotation calculators.','GST, मुनाफ़ा और कोटेशन कैलकुलेटर।']});
 D.google=['Continue with Google','Google से लॉग इन करें'];
-const PATH={home:'M3 11l9-8 9 8M5 10v10h14V10',ai:'M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 3v4M17 5h4',market:'M4 10h16l-2-6H6zM5 10v10h14V10',sell:'M12 5v14M5 12h14',need:'M5 4h14v17H5zM9 9h6M9 13h6',enq:'M4 5h16v11H9l-5 4z',agents:'M5 8h14v11H5zM12 4v4M9 13h1M14 13h1',prof:'M12 4a4 4 0 100 8 4 4 0 000-8M4 21c1-8 15-8 16 0',guide:'M4 14l12-8v12L4 14zM7 15v5h4',admin:'M12 3l8 3c0 8-3 12-8 15-5-3-8-7-8-15z'};
+const PATH={tools:'M14 4a5 5 0 00-5 7l-6 6 4 4 6-6a5 5 0 007-6l-4 3-3-3z',home:'M3 11l9-8 9 8M5 10v10h14V10',ai:'M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 3v4M17 5h4',market:'M4 10h16l-2-6H6zM5 10v10h14V10',sell:'M12 5v14M5 12h14',need:'M5 4h14v17H5zM9 9h6M9 13h6',enq:'M4 5h16v11H9l-5 4z',agents:'M5 8h14v11H5zM12 4v4M9 13h1M14 13h1',prof:'M12 4a4 4 0 100 8 4 4 0 000-8M4 21c1-8 15-8 16 0',guide:'M4 14l12-8v12L4 14zM7 15v5h4',admin:'M12 3l8 3c0 8-3 12-8 15-5-3-8-7-8-15z'};
 const CI=['M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5','M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4','M12 8a4 4 0 100 8 4 4 0 000-8M12 2v4M12 18v4M2 12h4M18 12h4','M3 5h8v6H3zM13 5h8v6h-8zM8 13h8v6H8z','M6 3h12v9H6zM4 12h16v4H4zM6 16v5M18 16v5','M7 8V3h10v5M4 8h16v9H4zM7 14h10v7H7z','M14 4a5 5 0 00-5 7l-6 6 4 4 6-6a5 5 0 007-6l-4 3-3-3z','M5 11h14c0 5-3 9-7 9s-7-4-7-9M9 3v4M13 3v4','M2 6h12v11H2zM14 10h4l4 4v3h-8','M3 21V9l6 4V9l6 4V4h6v17z','M3 8l9-5 9 5v13H3zM8 21v-8h8v8','M3 4h3l3 11h9l3-8H7M10 20h1M17 20h1'];
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,ico=i=>`<i class="ic" style="--h:${(i*47+165)%360}">${svg(CI[i])}</i>`;
 const CATS=[['📦','Packaging','पैकेजिंग'],['🔌','Electronics','इलेक्ट्रॉनिक्स'],['⚙️','Spare parts','पुर्ज़े'],['🏗️','Construction','निर्माण सामग्री'],['🪑','Furniture','फ़र्नीचर'],['🖨️','Printing','प्रिंटिंग'],['🔧','Repair','मरम्मत'],['🌾','Food supply','खाद्य आपूर्ति'],['🚚','Logistics','ट्रांसपोर्ट'],['🏭','Manufacturing','निर्माण इकाई'],['🏬','Wholesale','थोक'],['🛒','Retail','खुदरा']];
@@ -68,34 +92,37 @@ const inp=(id,v='',type='text')=>`<input id="${id}" type="${type}" placeholder="
 const btn=(k,act,id='')=>`<button data-a="${act}" data-id="${esc(id)}">${t(k)}</button>`;
 const card=h=>`<div class="c">${h}</div>`,cn=i=>CATS[i]?.[L+1]||'';
 const opts=(all,sel)=>`<select id="cat" aria-label="${t('cat')}">${all?`<option value="">${t('all')}</option>`:''}${CATS.map((c,i)=>`<option value="${i}" ${String(i)===String(sel)?'selected':''}>${c[L+1]}</option>`).join('')}</select>`;
-const toast=k=>{$('msg').textContent=t(k);setTimeout(()=>$('msg').textContent='',3000)};
+let tm;const say=x=>{clearTimeout(tm);$('msg').textContent=x;tm=setTimeout(()=>$('msg').textContent='',9000)},toast=k=>say(t(k));
+const why=(x,a)=>{const c=x.code||'',m={'auth/unauthorized-domain':['Add this domain in Firebase > Authentication > Settings > Authorized domains: ','Firebase > Authentication > Settings > Authorized domains में यह डोमेन जोड़ें: '],'auth/operation-not-allowed':['Enable this sign-in method in Firebase Authentication.','Firebase Authentication में यह लॉग इन तरीका Enable करें।'],'auth/invalid-credential':['Wrong email or password. New user? Tap Create account.','ईमेल या पासवर्ड गलत है। नए हैं तो खाता बनाएँ।'],'auth/email-already-in-use':['Account already exists. Tap Log in.','खाता पहले से है। लॉग इन करें।'],'auth/weak-password':['Use at least 6 characters.','कम से कम 6 अक्षर रखें।'],'auth/popup-blocked':['Allow pop-ups and try again.','पॉप-अप की अनुमति देकर दोबारा करें।'],'permission-denied':['Permission denied. Publish the latest Firestore rules.','अनुमति नहीं। नए Firestore rules Publish करें।']};
+if(x.k)return t(x.k);if(m[c])return m[c][L]+(c=='auth/unauthorized-domain'?location.hostname:'');if(a=='chat')return ['AI is not set up. Enable AI Logic in Firebase. ','AI चालू नहीं है। Firebase में AI Logic चालू करें। '][L]+String(x.message||'').slice(0,160);return t('fail')+' '+c};
 const get=async(col,field,v)=>(await F.getDocs(F.query(F.collection(db,col),...(field?[F.where(field,'==',v)]:[])))).docs.map(d=>({id:d.id,...d.data()}));
 const one=async(col,id)=>(await F.getDoc(F.doc(db,col,id))).data();
 const link=u=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`:'';
 const profile=p=>card(`<h2>${esc(p.name)}</h2><b>${t(p.status)}</b><br>${esc(p.type)}, ${esc(p.city)}<br>${esc(p.phone)}<br>${esc(p.cmail)}<br>${link(p.web)}<br>${link(p.social)}<br>${esc(p.bizid)}<p>${esc(p.about)}</p>`);
-const item=(p,extra='')=>card(`${/^data:image\//.test(p.photo)?`<img alt="" src="${esc(p.photo)}">`:''}<h2>${esc(p.name)}</h2>${cn(p.cat)}, ${esc(p.city)}<br><b>₹${+p.price}</b><div class="m">${t('qty')}: ${+p.qty} | ${t('moq')}: ${+p.moq}</div><p>${esc(p.desc)}</p><a href="https://wa.me/?text=${encodeURIComponent(p.name+', ₹'+p.price+', '+p.city)}" target="_blank" rel="noopener">${t('share')}</a>${extra}`);
+const item=(p,extra='')=>card(`${/^data:image\//.test(p.photo)?`<img alt="" src="${esc(p.photo)}">`:''}<h2>${esc(p.name)}</h2>${cn(p.cat)}, ${esc(p.city)}<br><b>₹${+p.price}</b><div class="m">${t('qty')}: ${+p.qty} | ${t('moq')}: ${+p.moq}</div><p>${esc(p.desc)}</p><a href="https://wa.me/?text=${encodeURIComponent(p.name+', ₹'+p.price+', '+p.city)}" target="_blank" rel="noopener">${t('share')}</a><br>${extra}`);
 const list=a=>a.join('')||card(t('none'));
 
 const V={
-home:()=>`<div class="c hero"><h1>${t('hero')}</h1><p>${t('sub')}</p>${btn('market','go','market')}</div><div class="g">${CATS.map((c,i)=>`<button class="c" data-a="cat" data-id="${i}" style="color:var(--ink);background:var(--card)">${ico(i)}<br>${c[L+1]}</button>`).join('')}</div>`,
-market:async()=>{const a=(await get('products','status','approved')).filter(p=>(cf===''||p.cat==cf)&&(p.name+p.city).toLowerCase().includes(q));return `<div class="c">${inp('search',q)}${opts(1,cf)}${btn('market','find')}</div><div class="g" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">${list(a.map(p=>item(p,btn('ask','ask',p.id)+btn('seller','view',p.owner))))}</div>`},
-sell:async()=>card(inp('pname')+opts()+inp('desc')+inp('price','','number')+inp('qty','','number')+inp('moq','','number')+inp('city')+`<label>${t('photo')}<input type="file" id="file" accept="image/*"></label>`+btn('save','add'))+list((await get('products','owner',user.uid)).map(p=>item(p,`<b>${t(p.status)}</b>${btn('del','delp',p.id)}`))),
+home:()=>`<div class="hero"><span class="pill">${t('pill')}</span><h1>${t('h1')} <em>${t('h2')}</em></h1><p>${t('sub')}</p><div class="cta"><button data-a="go" data-id="market">${t('explore')}</button><button class="ghost" data-a="go" data-id="prof">${t('join')}</button></div></div><div class="feat">${[['need','f1','d1'],['enq','f2','d2'],['tools','f3','d3']].map(x=>`<div class="c" data-a="go" data-id="${x[0]}"><i class="ic">${svg(PATH[x[0]])}</i><h2>${t(x[1])}</h2><p class="m">${t(x[2])}</p></div>`).join('')}</div><h2>${t('cat')}</h2><div class="g">${CATS.map((c,i)=>`<button class="c" data-a="cat" data-id="${i}" style="color:var(--ink);background:var(--card)">${ico(i)}<br>${c[L+1]}</button>`).join('')}</div>`,
+market:async()=>{const all=await get('products','status','approved'),cities=[...new Set(all.map(p=>p.city.trim().toLowerCase()))].sort();const a=all.filter(p=>(!cct||p.city.trim().toLowerCase()==cct)&&(cf===''||p.cat==cf)&&(p.name+p.city).toLowerCase().includes(q));return `<div class="c">${inp('search',q)}${opts(1,cf)}<select id="cityf" aria-label="${t('city')}"><option value="">${t('allc')}</option>${cities.map(c=>`<option ${c==cct?'selected':''}>${esc(c)}</option>`).join('')}</select>${btn('find','find')}</div><div class="g" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">${list(a.map(p=>item(p,btn('ask','ask',p.id)+btn('seller','view',p.owner))))}</div>`},
+sell:async()=>card(`<p class="m">${t('review')}</p>`+inp('pname')+opts()+inp('desc')+inp('price','','number')+inp('qty','','number')+inp('moq','','number')+inp('city')+`<label>${t('photo')}<input type="file" id="file" accept="image/*"></label>`+btn('save','add'))+list((await get('products','owner',user.uid)).map(p=>item(p,`<b>${t(p.status)}</b>${btn('del','delp',p.id)}`))),
 need:async()=>{const n=await get('needs'),p=await get('products','status','approved');return card(inp('pname')+opts()+inp('qty','','number')+inp('city')+btn('save','need'))+list(n.map(x=>card(`<b>${esc(x.name)}</b><br>${cn(x.cat)}, ${+x.qty}, ${esc(x.city)}<br>${t('matches')}: ${p.filter(y=>y.cat==x.cat&&y.qty>=x.qty&&y.moq<=x.qty).length}${btn('market','cat',x.cat)}`)))},
 enq:async()=>list([...await get('enquiries','buyer',user.uid),...await get('enquiries','seller',user.uid)].map(e=>card(`<b>${esc(e.pname)}</b><br>${t(e.state)} ${e.rate?'₹'+ +e.rate:''}${e.seller==user.uid&&e.state=='new'?inp('rate','','number')+btn('send','quote',e.id):''}${e.buyer==user.uid&&e.state=='quoted'?btn('accept','accept',e.id):''}`))),
 prof:async()=>{const p=await one('users',user.uid)||{};return (p.name?profile(p):'')+card(`<p class="m">${t('public')}</p>`+['name','type','city','phone','cmail','web','social','bizid','about'].map(k=>inp(k,p[k])).join('')+btn('save','prof')+btn('out','out'))},
 agents:async()=>{const mine=await get('products','owner',user.uid),e=await get('enquiries','seller',user.uid),n=await get('needs');const m=(h,a)=>`<h2>${t(h)}</h2>`+list(a);const msg=s=>card(`${esc(s)}<button data-a="copy" data-id="${esc(s)}">${t('copy')}</button>`);return card(t('anote'))+m('a1',n.flatMap(x=>mine.filter(p=>p.cat==x.cat&&p.qty>=x.qty&&p.moq<=x.qty).map(p=>card(`${esc(p.name)} ↔ ${esc(x.name)}, ${esc(x.city)}`))))+m('a2',e.filter(x=>x.state!='accepted').map(x=>msg(`${t('fmsg')} ${x.pname}`)))+m('a3',mine.map(p=>msg(`${t('dmsg')} ${p.name}, ${p.qty}, ${p.city}`)))},
 ai:()=>card(`<h2>${t('ai')}</h2><p class="m">${t('ainote')}</p>`+['s1','s2','s3'].map(k=>`<button class="chip" data-a="chip" data-id="${k}">${t(k)}</button>`).join(''))+chat.map(x=>card(`<b>${esc(x[0])}</b><p style="white-space:pre-wrap">${esc(x[1])}</p><button data-a="copy" data-id="${esc(x[1])}">${t('copy')}</button>`)).join('')+card(`<textarea id="q1" rows="3" placeholder="${t('q1')}"></textarea>`+btn('askai','chat')),
+tools:()=>card(`<h2>${t('gst')}</h2>`+inp('amt','','number')+inp('gr','18','number')+btn('calc','gst')+'<b id="o1"></b>')+card(`<h2>${t('margin')}</h2>`+inp('cost','','number')+inp('sp','','number')+btn('calc','margin')+'<b id="o2"></b>')+card(`<h2>${t('qm')}</h2>`+inp('cust')+inp('pname')+inp('qty','','number')+inp('rate','','number')+btn('wa','wa')),
 guide:()=>`<h2>${t('guide')}</h2>`+['g1','g2','g3','g4','g5'].map((k,i)=>card(`<b>${i+1}.</b> ${t(k)}`)).join(''),
 admin:async()=>{if(!isAdmin)return card(t('fail'));const [u,p,n,e]=await Promise.all(['users','products','needs','enquiries'].map(c=>get(c)));const sec=(h,a)=>`<h2>${t(h)} (${a.length})</h2>`+list(a);return sec('prof',u.map(x=>profile(x)+btn('approve','uok',x.id)+btn('reject','uno',x.id)+btn('del','udel',x.id)))+sec('market',p.map(x=>item(x,`<b>${t(x.status)}</b>`+btn('approve','pok',x.id)+btn('reject','pno',x.id)+btn('del','delp',x.id))))+sec('need',n.map(x=>card(`${esc(x.name)}, ${+x.qty}, ${esc(x.city)}${btn('del','ndel',x.id)}`)))+sec('enq',e.map(x=>card(`${esc(x.pname)}: ${t(x.state)} ${x.rate?'₹'+ +x.rate:''}${btn('del','edel',x.id)}`)))},
 login:()=>card(inp('email','','email')+inp('pass','','password')+btn('login','in')+btn('join','up')+btn('google','goog')+btn('reset','reset'))};
 
 let run=0;
 async function render(){const me=++run;document.documentElement.lang=L?'hi':'en';$('lg').textContent=L?'English':'हिंदी';
-$('n').innerHTML=['home','ai','market','sell','need','enq','agents','prof','guide',...(isAdmin?['admin']:[])].map(k=>`<button class="${k==page?'on':''}" data-a="go" data-id="${k}">${svg(PATH[k])}<span>${t(k)}</span></button>`).join('');
-let k=page;if(!user&&!['home','guide'].includes(k))k='login';
-let h;try{h=!db&&!['home','guide','login'].includes(k)?card(t('setup')):await V[k]()}catch(e){console.error(e);h=card(t('fail'))}
-if(me==run)$('m').innerHTML=(db?'':card(t('setup')))+h}
-const go=p=>{page=p;pic='';render();scrollTo(0,0)};
+$('n').innerHTML=['home','market','sell','ai','tools','need','enq','agents','prof','guide',...(isAdmin?['admin']:[])].map(k=>`<button class="${k==page?'on':''}" data-a="go" data-id="${k}">${svg(PATH[k])}<span>${t(k)}</span></button>`).join('')+`<button class="more" data-a="more">${svg('M4 7h16M4 12h16M4 17h16')}<span>${t('more')}</span></button>`;
+let k=page;if(!user&&!['home','guide','tools'].includes(k))k='login';
+let h;try{h=!db&&!['home','guide','login','tools'].includes(k)?card(t(loading?'wait':'setup')):await V[k]()}catch(e){console.error(e);h=card(t('fail'))}
+if(me==run)$('m').innerHTML=(db?'':card(t(loading?'wait':'setup')))+h}
+const go=p=>{page=p;pic='';$('n').classList.remove('all');render();scrollTo(0,0)};
 const add=(c,d)=>F.addDoc(F.collection(db,c),d),upd=(c,id,d)=>F.updateDoc(F.doc(db,c,id),d);
 const fields=a=>Object.fromEntries(a.map(k=>[k,val(k)]));
 const filled=(...a)=>{if(a.some(k=>!val(k)))throw 0};
@@ -108,7 +135,7 @@ in:()=>A.signInWithEmailAndPassword(auth,val('email'),val('pass')),
 up:()=>A.createUserWithEmailAndPassword(auth,val('email'),val('pass')),
 out:()=>A.signOut(auth),
 prof:()=>{filled('name','type','city');return F.setDoc(F.doc(db,'users',user.uid),{...fields(['name','type','city','phone','cmail','web','social','bizid','about']),status:'pending'})},
-add:()=>{filled('pname','price','qty','moq','city');return add('products',{owner:user.uid,name:val('pname'),cat:+val('cat'),desc:val('desc'),price:+val('price'),qty:+val('qty'),moq:+val('moq'),city:val('city'),photo:pic,status:'pending'})},
+add:()=>{filled('pname','price','qty','moq','city');if(+val('moq')>+val('qty'))throw {k:'moqerr'};return add('products',{owner:user.uid,name:val('pname'),cat:+val('cat'),desc:val('desc'),price:+val('price'),qty:+val('qty'),moq:+val('moq'),city:val('city'),photo:pic,status:'pending'})},
 need:()=>{filled('pname','qty','city');return add('needs',{owner:user.uid,name:val('pname'),cat:+val('cat'),qty:+val('qty'),city:val('city')})},
 ask:async id=>{const p=await one('products',id);return add('enquiries',{buyer:user.uid,seller:p.owner,product:id,pname:p.name,state:'new'})},
 quote:(id,el)=>upd('enquiries',id,{rate:+el.parentNode.querySelector('#rate').value,state:'quoted'}),
@@ -117,14 +144,18 @@ delp:id=>F.deleteDoc(F.doc(db,'products',id)),
 uok:id=>upd('users',id,{status:'verified'}),uno:id=>upd('users',id,{status:'rejected'}),
 pok:id=>upd('products',id,{status:'approved'}),pno:id=>upd('products',id,{status:'rejected'})};
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b)return;const {a,id}=b.dataset;
-if(a=='go')return go(id);if(a=='cat'){cf=id;q='';return go('market')}
-if(a=='find'){q=val('search').toLowerCase();cf=val('cat');return render()}
+if(a=='go')return go(id);if(a=='more')return $('n').classList.toggle('all');
+const num=i=>+val(i)||0,money=x=>'₹'+x.toLocaleString('en-IN',{maximumFractionDigits:2});
+if(a=='gst'){const x=num('amt'),g=x*num('gr')/100;$('o1').textContent=`GST ${money(g)} | ${money(x+g)}`;return}
+if(a=='margin'){const c=num('cost'),p=num('sp')-c;$('o2').textContent=money(p)+(c?` (${(p/c*100).toFixed(1)}%)`:'');return}
+if(a=='wa')return window.open('https://wa.me/?text='+encodeURIComponent(`${t('enq')}: ${val('cust')}\n${val('pname')}: ${num('qty')} × ${money(num('rate'))} = ${money(num('qty')*num('rate'))}`),'_blank');if(a=='cat'){cf=id;q='';return go('market')}
+if(a=='find'){q=val('search').toLowerCase();cct=val('cityf');cf=val('cat');return render()}
 if(a=='copy')return navigator.clipboard.writeText(id).then(()=>toast('ok'));
 if(a=='chip'){$('q1').value=t(id);return}
 if(!db)return toast('setup');if(!user&&!['in','up','reset','goog'].includes(a))return toast('need1');
 if(a=='view'){const p=await one('users',id).catch(()=>null);$('m').innerHTML=p?profile(p):card(t('pending'));return scrollTo(0,0)}
 if(['delp','udel','ndel','edel'].includes(a)&&!confirm(t('del')+'?'))return;
-b.disabled=true;try{await ACT[a](id,b);toast('ok');if(a!='in'&&a!='up')render()}catch(x){console.error(x);toast('fail')}b.disabled=false});
+b.disabled=true;try{await ACT[a](id,b);toast('ok');if(a!='in'&&a!='up')render()}catch(x){console.error(x);say(why(x,a))}b.disabled=false});
 document.addEventListener('change',e=>{const f=e.target.id=='file'&&e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const c=document.createElement('canvas'),s=Math.min(1,480/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);pic=c.toDataURL('image/jpeg',.6);URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f)});
 $('lg').onclick=()=>{L=1-L;try{localStorage.sbL=L}catch(e){}render()};
 $('th').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=='dark'?'':'dark'};
@@ -132,5 +163,5 @@ render();
 if(CONFIG.apiKey){const u='https://www.gstatic.com/firebasejs/12.2.1/firebase-';
 const [App,Au,Fs,Ck,Ai]=await Promise.all(['app','auth','firestore','app-check','ai'].map(n=>import(u+n+'.js')));
 const app=App.initializeApp(CONFIG);if(RECAPTCHA)Ck.initializeAppCheck(app,{provider:new Ck.ReCaptchaEnterpriseProvider(RECAPTCHA),isTokenAutoRefreshEnabled:true});model=Ai.getGenerativeModel(Ai.getAI(app,{backend:new Ai.GoogleAIBackend()}),{model:MODEL});A=Au;F=Fs;auth=A.getAuth(app);db=F.getFirestore(app);
-A.onAuthStateChanged(auth,async x=>{user=x;isAdmin=false;if(x)isAdmin=await F.getDoc(F.doc(db,'adminCheck','me')).then(()=>true,()=>false);go(page)})}
+loading=false;A.onAuthStateChanged(auth,async x=>{user=x;isAdmin=false;if(x)isAdmin=await F.getDoc(F.doc(db,'adminCheck','me')).then(()=>true,()=>false);go(page)})}
 </script></body></html>
